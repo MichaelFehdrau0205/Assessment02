@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Simple Page</title>
+</head>
+<body>
+     <header>
+        <h1>My Learning Experience</h1>
+        <nav>
+        <ul>
+            <li id="navline"><a href="#">Home</a><a href="#">Projects</a><a href="#">Jobs</a><a href="#">Blogs</a></li>
+            <!-- Removed About and Contact links -->
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="additional-content">
+            <h2>BEST AI tools to start with</h2>
+            <p>This three best AI tools to start out as a beginner for you to experience it.</p>
+            <ul>
+                <li><a href="http://www.chatgpt.com" target="_blank">ChatGPT</a></li>
+                <li><a href="http://claude.ai" target="_blank">Claude</a></li>
+                <li><a href="http://midjourney.com" target="_blank">MidJourney</a></li>
+            </ul>
+        </section>
+    
+    <!-- <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I am learning how webpages are structured.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Info</h2>
+            <p>Email: example@example.com</p>
+        </section>-->
+        <section>
+            <h2>Algorithm Learning</h2>
+            <img src="images/Algorithm.jpg" width="50%" height="50%">
+        </section>
+        <section>
+             <button onclick="toggleMessage()">Show Message</button>
+             <p id="hiddenMessage">🎉 🎉 🎉 Here is the surprise!!🎉 🎉 🎉 .</p>
+        </section>
+       
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Simple Webpage</p>
+    </footer>
+    <script>
+    function toggleMessage() {
+      const message = document.getElementById("hiddenMessage");
+      const button = document.querySelector("button");
+
+      if (message.style.display === "none") {
+        message.style.display = "block";
+        button.textContent = "Hide Message";
+      } else {
+        message.style.display = "none";
+        button.textContent = "Show Message";
+      }
+    }
+  </script>
+    
+</body>
+</html>
